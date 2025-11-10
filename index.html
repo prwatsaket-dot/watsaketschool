@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>โรงเรียนวัดสระเกศ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+        <header>
+            <nav class="navbar">
+             <a href="#" class="logo">
+                <!-- คุณสามารถใส่โลโก้โรงเรียนตรงนี้ -->
+                
+              
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">หน้าแรก</a></li>
+                <li><a href="hover-popup/teacher.html">บุคลกรโรงเรียน</a></li>
+
+                <li class="dropdown">
+                    <a href="#about-school" class="dropbtn">เกี่ยวกับโรงเรียน ▾</a>
+                    <ul class="dropdown-content">
+                <li><a href="#school-history">ประวัติโรงเรียน</a></li>
+            <!-- เพิ่มหัวข้ออื่นได้ เช่น วิสัยทัศน์ พันธกิจ -->
+            </ul>
+        </li>
+                <li><a href="#news">ข่าวประชาสัมพันธ์</a></li>
+                <li><a href="#contact">ติดต่อโรงเรียน</a></li>
+            </ul>
+        </nav>
+    </header>
+    <center>
+        <img src="IMG_01.jpeg" alt="Italian Trulli">
+            <marquee direction="left">
+                <h5 style="font-size: large;">เอกลักษณ์ของโรงเรียน : โรงเรียนสร้างเสริมคุณธรรม อัตลักษณ์ของโรงเรียน:สุภาพบุรุษ คนดี มีคุณธรรมปรัชญาโรงเรียน : สุสสูสํ ลภเต ปญฺญํ การฟังด้วยดีย่อมได้ปัญญา  คำขวัญโรงเรียน : เรียนให้รู้ ดูให้งาม ทำให้เป็น เล่นให้เลิศ</h5> 
+            </marquee>
+
+        <div class="spacer">เลื่อนลงมาเพื่อดูวิดีโอ ↓</div>
+            <video id="myVideo" muted playsinline preload="metadata" controls>
+                <source src="VTR โรงเรียนวัดสระเกศ  67.mp4" type="video/mp4">
+                เบราว์เซอร์ของคุณไม่รองรับวิดีโอ
+            </video>
+        <div class="spacer">↑ เลื่อนกลับขึ้นเพื่อหยุดวิดีโอ</div>
+        <script>
+            const video = document.getElementById("myVideo");
+            const observer = new IntersectionObserver(entries=>{
+                entries.forEach(e=>{
+                if(e.isIntersecting) video.play();
+                else video.pause();
+                });
+            },{threshold:0.5});
+            observer.observe(video);
+        </script>
+    </center>
+
+    <h2>ประกาศเรื่องอะไรก็ไม่รู้แต่ใส่เอาไว้ก่อน</h2>
+    <main>
+        <section id="home" class="content-section">
+            <h1>นวัตกรรมสร้างสรรค์คนดี ธนาคารความดี</h1>
+            <p><a href="innovation/innovation.html">อ่านเพิ่มเติม...อัปเดตข่าวสารนวัตกรรมสร้างสรรค์คนดี ธนาคารความดีล่าสุดของโรงเรียน</a></p>
+        </section>
+
+        <section id="home" class="content-section">
+            <h1>กระดานข่าวประชาสัมพันธ์โรงเรียน</h1>
+            <p><a href="news.html">อ่านเพิ่มเติม...อัปเดตข่าวสารและกิจกรรมล่าสุดของโรงเรียน</a></p>
+        </section>
+
+        <section id="about-school" class="content-section">
+            <h1>ภาพกิจกรรม</h1>
+            <p><a href="activity.html">อ่านเพิ่มเติม...อัปเดตภาพกิจกรรมล่าสุดของโรงเรียน</a></p>
+        </section>
+
+        <section id="news" class="content-section">
+            <h1>ประวัติโรงเรียน</h1>
+            <p><a href="history.html">อ่านเพิ่มเติม...อัปเดตข่าวสารและกิจกรรมล่าสุดของโรงเรียน</a></p>
+        </section>
+
+        <section id="ita-info" class="content-section">
+            <h1>ข้อมูล ITA การเปิดเผยข้อมูลสาธารณะ</h1>
+            <p><a href="ITA.html">อ่านเพิ่มเติม...อัปเดตการเปิดข้อมูลสาธารณะล่าสุดของโรงเรียน</a></p>
+        </section>
+    </main>
+
+    <center><h1>ข้อมูลสารสนเทศโรงเรียนวัดสระเกศ</h1></center>
+
+<!-- กิจกรรมส่วนที่ 1 -->
+  <section class="activities">
+    <div class="activity-card">
+        <a href="https://drive.google.com/file/d/1yMX5n5GHJimT2rUB5PDtBeBXfVlow6JA/view?usp=sharing" target="_blank"></a>
+        <img src="คู่มือนักเรียนและผู้ปกครอง 2568_pages-to-jpg-0001.jpg" alt="คู่มือนักเรียนและผู้ปกครอง">
+        <div class="info">
+          <h3>คู่มือนักเรียนและผู้ปกครอง</h3>
+          <p>ประจำปีการศึกษา 2568 </p>
+          </div>
+    </div>
+
+
+    <div class="activity-card">
+      <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=60" alt="กิจกรรมกีฬาสี">
+      <div class="info">
+        <h3>กิจกรรมกีฬาสี</h3>
+        <p>เสริมสร้างความสามัคคีในหมู่นักเรียน และส่งเสริมสุขภาพทางกายและใจ</p>
+      </div>
+    </div>
+<!-- กิจกรรมส่วนที่ 2 -->
+    <div class="activity-card">
+      <img src="https://images.unsplash.com/photo-1530018607912-eff2daa1bac4?auto=format&fit=crop&w=800&q=60" alt="กิจกรรมวันแม่">
+      <div class="info">
+        <h3>กิจกรรมวันแม่</h3>
+        <p>เพื่อรำลึกถึงพระคุณของแม่ และปลูกฝังความกตัญญูให้กับนักเรียน</p>
+      </div>
+    </div>
+  </section> <br>
+
+  <section class="activities">
+    <div class="activity-card">
+      <img src="https://images.unsplash.com/photo-1606761568499-6d2451b23c76?auto=format&fit=crop&w=800&q=60" alt="กิจกรรมวันเด็ก">
+      <div class="info">
+        <h3>กิจกรรมวันเด็ก</h3>
+        <p>จัดขึ้นเพื่อให้นักเรียนได้ร่วมสนุกกับเกม การแสดง และรับของรางวัลมากมาย</p>
+      </div>
+    </div>
+
+    <div class="activity-card">
+      <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=60" alt="กิจกรรมกีฬาสี">
+      <div class="info">
+        <h3>กิจกรรมกีฬาสี</h3>
+        <p>เสริมสร้างความสามัคคีในหมู่นักเรียน และส่งเสริมสุขภาพทางกายและใจ</p>
+      </div>
+    </div>
+
+    <div class="activity-card">
+      <img src="https://images.unsplash.com/photo-1530018607912-eff2daa1bac4?auto=format&fit=crop&w=800&q=60" alt="กิจกรรมวันแม่">
+      <div class="info">
+        <h3>กิจกรรมวันแม่</h3>
+        <p>เพื่อรำลึกถึงพระคุณของแม่ และปลูกฝังความกตัญญูให้กับนักเรียน</p>
+      </div>
+    </div>
+  </section>
+
+    <footer>
+        <p>&copy; 2025 โรงเรียนวัดสระเกศ ฝ่ายประชาสัมพันธ์ นายจิรภาส พวงมะลัย. สงวนลิขสิทธิ์.</p>
+    </footer>
+</body>
+</html>
+    
